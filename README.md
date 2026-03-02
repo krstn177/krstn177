@@ -24,7 +24,7 @@
 - **Back-end:** Node.js, Express
 - C# with ASP.NET & Entity Framework Core
 - SQL & NoSQL Databases
-- Foundations of Python, Rust and C++
+- Foundations of Python, Rust, Java, PHP and C++
 
 **Other Skills:**
 - REST APIs
