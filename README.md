@@ -1,7 +1,8 @@
 # I'm Kristiyan
 
-🎓 21 y/o Software Engineering student at **St. Cyril and St. Methodius University of Veliko Tarnovo**  
+🎓 22 y/o Software Engineering student at **St. Cyril and St. Methodius University of Veliko Tarnovo**  
 💻 Motivated Web Developer with both **Front-end** and **Back-end** experience  
+💼 Currently working at Accedia
 📚 Lifelong learner with a solid foundation from **SoftUni** and **High School in Application Programming**
 
 ---
